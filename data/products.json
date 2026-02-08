@@ -1,0 +1,206 @@
+[
+  {
+    "id": "mystique-vert",
+    "name": "Mystique Vert",
+    "family": "Amadeirado • Cítrico",
+    "short": "Frescor elegante com fundo amadeirado. Assinatura sofisticada.",
+    "type": "Eau de Parfum",
+    "image": "assets/perfumes/p1.jpg",
+    "notes": {
+      "top": [
+        "Bergamota",
+        "Zimbro"
+      ],
+      "heart": [
+        "Vetiver",
+        "Lavanda"
+      ],
+      "base": [
+        "Musgo de Carvalho",
+        "Sândalo"
+      ]
+    },
+    "details": {
+      "intensity": "Média-Alta",
+      "longevity": "6–8h",
+      "sillage": "Moderado",
+      "occasion": "Dia/noite • Versátil",
+      "season": "Outono/Primavera"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  },
+  {
+    "id": "eclat-lunaire",
+    "name": "Éclat Lunaire",
+    "family": "Floral • Atalcado",
+    "short": "Delicadeza luminosa com sensação limpa e macia.",
+    "type": "Eau de Parfum",
+    "image": "assets/perfumes/p2.jpg",
+    "notes": {
+      "top": [
+        "Aldeídos",
+        "Pêra"
+      ],
+      "heart": [
+        "Íris",
+        "Jasmim"
+      ],
+      "base": [
+        "Baunilha",
+        "Almíscar"
+      ]
+    },
+    "details": {
+      "intensity": "Média",
+      "longevity": "5–7h",
+      "sillage": "Suave",
+      "occasion": "Trabalho • Encontros",
+      "season": "Primavera/Verão"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  },
+  {
+    "id": "laube-royale",
+    "name": "L'Aube Royale",
+    "family": "Fougère • Fresco",
+    "short": "Clássico contemporâneo: fresco verde com toque elegante.",
+    "type": "Eau de Toilette",
+    "image": "assets/perfumes/p3.jpg",
+    "notes": {
+      "top": [
+        "Toranja",
+        "Alecrim"
+      ],
+      "heart": [
+        "Sálvia",
+        "Gerânio"
+      ],
+      "base": [
+        "Âmbar",
+        "Cedro"
+      ]
+    },
+    "details": {
+      "intensity": "Média",
+      "longevity": "4–6h",
+      "sillage": "Moderado",
+      "occasion": "Dia a dia",
+      "season": "Verão/Primavera"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  },
+  {
+    "id": "noir-santal",
+    "name": "Noir Santal",
+    "family": "Ambarado • Amadeirado",
+    "short": "Sândalo cremoso e especiado. Sensual e envolvente.",
+    "type": "Parfum",
+    "image": "assets/perfumes/p4.jpg",
+    "notes": {
+      "top": [
+        "Cardamomo",
+        "Pimenta Rosa"
+      ],
+      "heart": [
+        "Sândalo",
+        "Figo"
+      ],
+      "base": [
+        "Benjoim",
+        "Patchouli"
+      ]
+    },
+    "details": {
+      "intensity": "Alta",
+      "longevity": "8–10h",
+      "sillage": "Marcante",
+      "occasion": "Noite • Eventos",
+      "season": "Inverno/Outono"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  },
+  {
+    "id": "rosa-absoluta",
+    "name": "Rosa Absoluta",
+    "family": "Floral • Rosado",
+    "short": "Rosa com toque frutado e fundo aveludado. Romântico.",
+    "type": "Eau de Parfum",
+    "image": "assets/perfumes/p5.jpg",
+    "notes": {
+      "top": [
+        "Framboesa",
+        "Lichia"
+      ],
+      "heart": [
+        "Rosa",
+        "Peônia"
+      ],
+      "base": [
+        "Madeiras Claras",
+        "Musk"
+      ]
+    },
+    "details": {
+      "intensity": "Média",
+      "longevity": "6–8h",
+      "sillage": "Moderado",
+      "occasion": "Encontros • Presentes",
+      "season": "Primavera"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  },
+  {
+    "id": "brisa-citrica",
+    "name": "Brisa Cítrica",
+    "family": "Cítrico • Aromático",
+    "short": "Explosão de frescor com sensação de banho tomado.",
+    "type": "Eau de Cologne",
+    "image": "assets/perfumes/p6.jpg",
+    "notes": {
+      "top": [
+        "Limão Siciliano",
+        "Mandarina"
+      ],
+      "heart": [
+        "Chá Verde",
+        "Neroli"
+      ],
+      "base": [
+        "Vetiver",
+        "Almíscar"
+      ]
+    },
+    "details": {
+      "intensity": "Leve",
+      "longevity": "3–5h",
+      "sillage": "Suave",
+      "occasion": "Academia • Calor",
+      "season": "Verão"
+    },
+    "links": {
+      "ml": "https://www.mercadolivre.com.br/",
+      "shopee": "https://shopee.com.br/",
+      "amazon": "https://www.amazon.com.br/"
+    }
+  }
+]

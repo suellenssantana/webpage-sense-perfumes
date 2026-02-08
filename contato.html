@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./css/styles.css" />
+
+<title>Contato — Sensé Perfumes</title>
+<meta name="description" content="Fale com a Sensé Perfumes. Parcerias, anúncios, dúvidas e suporte." />
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <div class="brand" aria-label="Sensé Perfumes">
+      <img src="./assets/logo.jpeg" alt="Logo Sensé Perfumes" />
+      <div class="brand__text">
+        <div class="brand__name">Sensé</div>
+        <div class="brand__sub">Perfumes</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="./index.html">Catálogo</a>
+      <a href="./contato.html" aria-current="page">Contato</a>
+    </nav>
+
+    <div class="controls">
+      <a class="btn btn--ghost" href="./index.html">Voltar</a>
+      <a class="btn btn--primary" href="#anuncios">Anunciar</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" class="page">
+  <div class="container page-grid">
+    <section class="form" aria-label="Formulário de contato">
+      <h1 class="h-title" style="font-size:34px;margin-bottom:10px">Contato</h1>
+      <p class="small" style="margin-top:0">
+        Para dúvidas, parcerias e publicidade, preencha o formulário abaixo.
+        (Nesta versão demo, o envio é simulado — depois conectamos a um backend, e-mail ou automação.)
+      </p>
+
+      <form>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" autocomplete="name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" required></textarea>
+        </div>
+
+        <button class="btn btn--primary" type="submit">Enviar</button>
+      </form>
+
+      <div class="notes" style="border-top:0;padding-top:0;margin-top:18px">
+        <h4>Outros canais</h4>
+        <p class="small" style="margin:0">
+          WhatsApp: (coloque aqui seu número)<br>
+          Instagram: (link)<br>
+          E-mail: (contato@)
+        </p>
+      </div>
+    </section>
+
+    <aside class="hero__aside" id="anuncios" aria-label="Espaço de publicidade">
+      <div class="notice">
+        <b>Publicidade</b>
+        <p>Este site tem espaço dedicado para anúncios. Podemos inserir banners, cards patrocinados e posições premium.</p>
+      </div>
+
+      <div class="ad-slot">
+        <small>Publicidade</small>
+        <strong>Banner 300x600</strong>
+        <p>Formato “meia página” para campanhas de alto impacto.</p>
+      </div>
+
+      <div class="ad-slot">
+        <small>Publicidade</small>
+        <strong>Banner 300x250</strong>
+        <p>Para afiliados, cupons e promoções.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <h4>Links</h4>
+      <a href="./index.html">Catálogo</a><br>
+      <a href="./contato.html">Contato</a>
+    </div>
+    <div>
+      <h4>Mídias sociais</h4>
+      <a href="#" target="_blank" rel="noopener">Instagram</a><br>
+      <a href="#" target="_blank" rel="noopener">TikTok</a><br>
+      <a href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <div>
+      <h4>Marketplaces</h4>
+      <a href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener">Mercado Livre</a><br>
+      <a href="https://shopee.com.br/" target="_blank" rel="noopener">Shopee</a><br>
+      <a href="https://www.amazon.com.br/" target="_blank" rel="noopener">Amazon</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="copy">© <span id="year"></span> Sensé Perfumes — O site foi O site foi desenvolvido por Suellen Santana.</div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5500000000000?text=Ol%C3%A1%21%20Quero%20falar%20sobre%20a%20Sens%C3%A8%20Perfumes." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  
+<svg viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M19.11 17.38c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.28-.72.9-.88 1.09-.16.18-.32.2-.6.07-.28-.14-1.18-.43-2.25-1.38-.83-.74-1.39-1.66-1.55-1.94-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.46-.62-.47-.16 0-.35 0-.53 0-.18 0-.46.07-.7.35-.25.28-.92.9-.92 2.2 0 1.29.95 2.54 1.08 2.72.14.18 1.87 2.86 4.54 4.01.63.27 1.13.43 1.52.55.64.2 1.22.17 1.68.1.51-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.2-.53-.34ZM16.04 3C9.4 3 4 8.4 4 15.04c0 2.34.68 4.61 1.97 6.56L4 29l7.59-1.93A12 12 0 0 0 28.08 15.04C28.08 8.4 22.68 3 16.04 3Zm0 21.73c-1.96 0-3.88-.52-5.55-1.5l-.4-.24-4.5 1.14 1.2-4.38-.26-.45a9.7 9.7 0 0 1-1.51-5.25c0-5.37 4.37-9.74 9.74-9.74 5.37 0 9.74 4.37 9.74 9.74 0 5.37-4.37 9.74-9.74 9.74Z"/>
+</svg>
+
+</a>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="./js/contato.js"></script>
+</body>
+</html>
